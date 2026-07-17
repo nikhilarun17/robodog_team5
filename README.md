@@ -13,12 +13,12 @@ Bill of Materials after extensive research for components
 
 ### Anandhu:
 Designed the entire CAD Model and helped with conversion of the model to urdf. Helped with compiling the BOM.
-
+![alt text](image-1.png)
 ### Hargun Kaur:
 Helped organise meetings and get the project started.
 
 ### Nikhil Arun:
 Did Simulations (right now just camera detection and motion with joystick) for the robodog in isaacsim after training in it. Did the urdf for the robodog. Helped with compiling the BOM and slighly in pcb (gave main connections to do)
-
+![alt text](image.png)
 ### Sanjeev:
 Did the power distribution and the drive pcb for the rover.
